@@ -260,6 +260,6 @@ In this case, you can imagine that authorize would have done something like this
 It is now complete.
 
 ## And
-As you can see, Banken is a small library. But it can separate the logic of Controller and View to Loyalty layer. And it is very useful as Fat Controller measures
+As you can see, Banken is a small library. But it can separate the logic of Controller and View to Loyalty layer. And it is very useful as Fat Controller measures.
 Remember that all of the loyalty class are just plain Ruby classes, which means you can use the same mechanisms you always use to DRY things up. Encapsulate a set of permissions into a module and include them in multiple policies. 
 Banken is very simple internal implementation and is not an extension of Rails. If it is Rails version up. it will not be a problem.
