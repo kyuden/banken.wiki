@@ -163,8 +163,8 @@ class PostsController < ApplicationController
   # 他の処理は省略
   
   def update
-  　authorize! @post
-  　
+    authorize! @post
+
     if @post.update(post_params)
       redirect_to @post, notice: 'Post was successfully updated.'
     else
