@@ -163,8 +163,8 @@ You can create `PostsLoyalty` that inherits from `ApplicationLoyalty` in `app/lo
 # app/controllers/posts_controller.rb
 class PostsController < ApplicationController
   def update
-  　authorize! @post
-  　
+    authorize! @post
+
     if @post.update(post_params)
       redirect_to @post, notice: 'Post was successfully updated.'
     else
