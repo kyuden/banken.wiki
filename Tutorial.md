@@ -184,8 +184,8 @@ In this case, you can imagine that authorize would have done something like this
 
 ```ruby
   def update
-  　raise "not authorized" unless PostsLoyalty.new(current_user, @post).update?
-  　
+    raise "not authorized" unless PostsLoyalty.new(current_user, @post).update?
+
     if @post.update(post_params)
       redirect_to @post, notice: 'Post was successfully updated.'
     else
