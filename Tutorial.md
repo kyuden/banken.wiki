@@ -1,4 +1,4 @@
-This tutorial introduce how to create authorization with Banken
+This tutorial is an introduction to creating authorization with Banken.
 
 ## Requirement
 
